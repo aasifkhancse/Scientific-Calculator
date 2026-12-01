@@ -112,6 +112,7 @@ Example Output
 0. Exit
 
 Enter your choice:
+
 ```
 Purpose
 
